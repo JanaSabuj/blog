@@ -44,3 +44,12 @@ git push --force git@github.com:${GitHubUser}/JanaSabuj.github.io.git master
 #  1728  cd hugo-bearblog/
 #  1739  cd hugo-bearblog/
 #  2000  history | grep hugo
+
+# hugo theme fix
+# cd /Users/sabujjana/Documents/projects/blog/janasabujblog
+# # Remove the empty/incorrect folders
+# rm -rf themes/hugo-bearblog
+# rm -rf themes/themes
+#
+# # Clone the official theme directly into the correct path
+# git clone https://github.com/janraasch/hugo-bearblog themes/hugo-bearblog
