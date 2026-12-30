@@ -1,51 +1,81 @@
 <!DOCTYPE html>
 <html lang="en-us">
 
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="shortcut icon" href="https://janasabuj.github.io/images/favicon.png" />
-<title>icpc | Sabuj Jana</title>
-<meta name="title" content="icpc" />
+<link rel="shortcut icon" href="http://localhost:1313/images/favicon.png" />
+<title>Icpc | Sabuj Jana</title>
+<meta name="title" content="Icpc" />
 <meta name="description" content="Sabuj Jana" />
 <meta name="keywords" content="amazon,ambient,api,certification,cloud,cluster,codeforces,company,concurrency,docker,download,elb,fullstack,gcp,gh-pages,golang,haproxy,helm,http,icpc,internship,intro,istio,javascript,k8soperator,kubernetes,linux,medium,mysql,nginx,pandoc,python,react,swag,ubuntu,waypoint,ztunnel," />
 
 
-<meta property="og:title" content="icpc" />
-<meta property="og:description" content="Sabuj Jana" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://janasabuj.github.io/tags/icpc/" />
-<meta property="og:image" content="https://janasabuj.github.io/images/share.png"/>
-<meta property="og:updated_time" content="2022-01-07T11:18:34+05:30" /><meta property="og:site_name" content="Sabuj Jana" />
+<meta property="og:url" content="http://localhost:1313/tags/icpc/">
+	<meta property="og:site_name" content="Sabuj Jana">
+	<meta property="og:title" content="Icpc">
+	<meta property="og:description" content="Sabuj Jana">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="website">
+		<meta property="og:image" content="http://localhost:1313/images/share.png">
 
 
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://janasabuj.github.io/images/share.png"/>
 
-<meta name="twitter:title" content="icpc"/>
-<meta name="twitter:description" content="Sabuj Jana"/>
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="http://localhost:1313/images/share.png">
+	<meta name="twitter:title" content="Icpc">
+	<meta name="twitter:description" content="Sabuj Jana">
 
 
 
-<meta itemprop="name" content="icpc">
-<meta itemprop="description" content="Sabuj Jana">
+
+	<meta itemprop="name" content="Icpc">
+	<meta itemprop="description" content="Sabuj Jana">
+	<meta itemprop="datePublished" content="2022-01-07T11:18:34+05:30">
+	<meta itemprop="dateModified" content="2022-01-07T11:18:34+05:30">
+	<meta itemprop="image" content="http://localhost:1313/images/share.png">
 <meta name="referrer" content="no-referrer-when-downgrade" />
 
-  <link rel="alternate" type="application/rss+xml" href="https://janasabuj.github.io/tags/icpc/index.xml" title="Sabuj Jana" />
+  <link rel="alternate" type="application/rss+xml" href="http://localhost:1313/tags/icpc/index.xml" title="Sabuj Jana" />
   <style>
+  :root {
+    --width: 720px;
+    --font-main: Verdana, sans-serif;
+    --font-secondary: Verdana, sans-serif;
+    --font-scale: 1em;
+    --background-color: #fff;
+    --heading-color: #222;
+    --text-color: #444;
+    --link-color: #3273dc;
+    --visited-color: #8b6fcb;
+    --blockquote-color: #222;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background-color: #01242e;
+      --heading-color: #eee;
+      --text-color: #ddd;
+      --link-color: #8cc2dd;
+      --visited-color: #8b6fcb;
+      --blockquote-color: #ccc;
+    }
+  }
+
   body {
-    font-family: Verdana, sans-serif;
+    font-family: var(--font-secondary);
+    font-size: var(--font-scale);
     margin: auto;
     padding: 20px;
-    max-width: 720px;
+    max-width: var(--width);
     text-align: left;
-    background-color: #fff;
+    background-color: var(--background-color);
     word-wrap: break-word;
     overflow-wrap: break-word;
     line-height: 1.5;
-    color: #444;
+    color: var(--text-color);
   }
 
   h1,
@@ -53,40 +83,42 @@
   h3,
   h4,
   h5,
-  h6,
-  strong,
-  b {
-    color: #222;
+  h6 {
+    font-family: var(--font-main);
+    color: var(--heading-color);
   }
 
   a {
-    color: #3273dc;
-     
-  }
-
-  .title {
+    color: var(--link-color);
+    cursor: pointer;
     text-decoration: none;
-    border: 0;
   }
 
-  .title span {
-    font-weight: 400;
+  a:hover {
+    text-decoration: underline;
   }
 
   nav a {
-    margin-right: 10px;
+    margin-right: 8px;
   }
 
-  textarea {
-    width: 100%;
-    font-size: 16px;
+  strong,
+  b {
+    color: var(--heading-color);
   }
 
-  input {
-    font-size: 16px;
+  button {
+    margin: 0;
+    cursor: pointer;
   }
 
-  content {
+  time {
+    font-family: monospace;
+    font-style: normal;
+    font-size: 15px;
+  }
+
+  main {
     line-height: 1.6;
   }
 
@@ -94,54 +126,57 @@
     width: 100%;
   }
 
+  hr {
+    border: 0;
+    border-top: 1px dashed;
+  }
+
   img {
     max-width: 100%;
   }
 
   code {
-    padding: 2px 5px;
-    background-color: #f2f2f2;
-  }
-
-  pre code {
-    color: #222;
-    display: block;
-    padding: 20px;
-    white-space: pre-wrap;
-    font-size: 14px;
-    overflow-x: auto;
-  }
-
-  div.highlight pre {
-    background-color: initial;
-    color: initial;
-  }
-
-  div.highlight code {
-    background-color: unset;
-    color: unset;
+    font-family: monospace;
+    padding: 2px;
+    border-radius: 3px;
   }
 
   blockquote {
     border-left: 1px solid #999;
-    color: #222;
+    color: var(--blockquote-color);
     padding-left: 20px;
     font-style: italic;
   }
 
   footer {
-    padding: 25px;
+    padding: 25px 0;
     text-align: center;
   }
 
-  .helptext {
-    color: #777;
-    font-size: small;
+  .title:hover {
+    text-decoration: none;
   }
 
-  .errorlist {
-    color: #eba613;
-    font-size: small;
+  .title h1 {
+    font-size: 1.5em;
+  }
+
+  .inline {
+    width: auto !important;
+  }
+
+  .highlight,
+  .code {
+    border-radius: 3px;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    overflow-x: auto;
+  }
+
+  .highlight pre,
+  .code pre {
+    min-width: 100%;
+    width: max-content;
   }
 
    
@@ -159,55 +194,7 @@
   }
 
   ul.blog-posts li a:visited {
-    color: #d1d141;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    body {
-      background-color: #201e1e;
-      color: #f6eeee;
-    }
-
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6,
-    strong,
-    b {
-      color: #eee;
-    }
-
-    a {
-      color: #67f40f;
-    }
-
-    a:hover, a:visited, a:link, a:active {
-    text-decoration: none;
-    }
-
-    code {
-      background-color: #777777;
-    }
-
-    pre code {
-      color: #ddd;
-    }
-
-    blockquote {
-      color: #ccc;
-    }
-
-    textarea,
-    input {
-      background-color: #252525;
-      color: #ddd;
-    }
-
-    .helptext {
-      color: #aaa;
-    }
+    color: var(--visited-color);
   }
 
 </style>
@@ -218,8 +205,7 @@
   <header><a href="/" class="title">
   <h2>Sabuj Jana</h2>
 </a>
-<nav><a href="/">Home</a>
-
+<nav>
 <a href="/work/">Work</a>
 
 <a href="/posts">Blogs</a>
@@ -228,13 +214,12 @@
 
 <a href=""></a>
 
-
 </nav>
 </header>
   <main>
 <content>
   
-  <h3 style="margin-bottom:0">Filtering for "icpc"</h3>
+  <h3 style="margin-bottom:0">Filtering for "Icpc"</h3>
   <small>
     <a href="/blog">Remove filter</a>
   </small>
@@ -244,16 +229,15 @@
     <li>
       <span>
         <i>
-          <time datetime='2022-01-07' pubdate>
+          <time datetime='2022-01-07'>
             07 Jan, 2022
           </time>
         </i>
       </span>
-      <a href="https://janasabuj.github.io/posts/icpc/">ICPC Swag — Team Bruteforce</a>
+      <a href="http://localhost:1313/posts/icpc/">ICPC Swag — Team Bruteforce</a>
     </li>
     
   </ul>
-  
   
 </content>
 
@@ -261,7 +245,7 @@
   <footer>
 </footer>
 
-    
+  
 </body>
 
 </html>

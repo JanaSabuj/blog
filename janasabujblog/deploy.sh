@@ -16,7 +16,7 @@ echo "Updating master branch"
 cd public
 git init
 
-# Github variables 
+# Github variables
 export GitHubEmail=sabujlovescoding@gmail.com
 export GitHubUser=JanaSabuj
 

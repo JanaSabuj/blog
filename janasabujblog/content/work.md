@@ -1,17 +1,26 @@
 ---
 title: "Work"
-date: 2023-04-11T09:54:05+05:30
+date: 2026-04-11T09:54:05+05:30
 description: List of comapanies where I have worked
 menu: main
 weight: 2
 ---
 
-Backend and Platform/Infra Engineer. 
+Backend and Cloud-Native Platform/Infrastructure Engineer. 
 
 ## Work
 
+#### SDE3, Flipkart
+Bengaluru, *2026 - Present*
+- Strategic On-Prem/Public-Cloud (Hybrid) Multi DataCenter Projects
+- Istio Service-Mesh Infra and Kubernetes Loadbalancing Platform at Scale (1Million+ RPS)
+- Realtime ELB Log Analytics Infra
+Tech Stack: Golang, Istio, Kubernetes, Temporal, Kafka, Apache Pinot, GKE
+
 #### SDE2, Flipkart
-Bengaluru, *2024 - Present*
+Bengaluru, *2024 - 2026*
+- Hybrid Cloud Infra
+- Designed and built a cloud-native Go operator and custom Kubernetes CRD to rollout Istio (CNCF) Service Mesh in an interim-ambient mode for Flipkart's multi-DC cluster fleets
 - Building an on-prem cloud native kubernetes operator solution to rollout Istio for entire Flipkart ecosystem 
 - Tech Stack: Golang, Istio, Kubernetes, Kubebuilder, FCP, Google Kubernetes Engine (GKE)
 
@@ -47,4 +56,3 @@ Remote, *May 2020 - Oct 2020*
 #### Software Engineer Intern, Xelpmoc Design and Tech
 Kolkata, *May 2019 - Jun 2019*
 - Member of the Front-End Team at DataSutram.
-

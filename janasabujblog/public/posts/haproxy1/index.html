@@ -1,67 +1,99 @@
 <!DOCTYPE html>
 <html lang="en-us">
 
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="shortcut icon" href="https://janasabuj.github.io/images/favicon.png" />
+<link rel="shortcut icon" href="http://localhost:1313/images/favicon.png" />
 <title>Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1 | Sabuj Jana</title>
 <meta name="title" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1" />
 <meta name="description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
 Thought of starting a blog to assimilate some ideas in a fun and interesting way. In this blogpost, I have talked about hands on loadbalancing with haproxy, coupled with go and docker compose.
-In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing." />
+In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing. We see what pitfalls your app can land into without loadbalancing, and then go on to setup a docker compose cluster locally to test our app with haproxy armoring it. And of course, memes included!" />
 <meta name="keywords" content="haproxy,golang,docker,elb,cloud,medium," />
 
 
-<meta property="og:title" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1" />
-<meta property="og:description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
+<meta property="og:url" content="http://localhost:1313/posts/haproxy1/">
+	<meta property="og:site_name" content="Sabuj Jana">
+	<meta property="og:title" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1">
+	<meta property="og:description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
 Thought of starting a blog to assimilate some ideas in a fun and interesting way. In this blogpost, I have talked about hands on loadbalancing with haproxy, coupled with go and docker compose.
-In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="https://janasabuj.github.io/posts/haproxy1/" />
-<meta property="og:image" content="https://janasabuj.github.io/images/share.png"/>
-<meta property="article:published_time" content="2023-02-23T11:24:56+05:30" />
-<meta property="article:modified_time" content="2023-02-23T11:24:56+05:30" /><meta property="og:site_name" content="Sabuj Jana" />
+In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing. We see what pitfalls your app can land into without loadbalancing, and then go on to setup a docker compose cluster locally to test our app with haproxy armoring it. And of course, memes included!">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2023-02-23T11:24:56+05:30">
+		<meta property="article:modified_time" content="2023-02-23T11:24:56+05:30">
+		<meta property="article:tag" content="Haproxy">
+		<meta property="article:tag" content="Golang">
+		<meta property="article:tag" content="Docker">
+		<meta property="article:tag" content="Elb">
+		<meta property="article:tag" content="Cloud">
+		<meta property="article:tag" content="Medium">
+		<meta property="og:image" content="http://localhost:1313/images/share.png">
 
 
 
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:image" content="https://janasabuj.github.io/images/share.png"/>
 
-<meta name="twitter:title" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1"/>
-<meta name="twitter:description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="http://localhost:1313/images/share.png">
+	<meta name="twitter:title" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1">
+	<meta name="twitter:description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
 Thought of starting a blog to assimilate some ideas in a fun and interesting way. In this blogpost, I have talked about hands on loadbalancing with haproxy, coupled with go and docker compose.
-In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing."/>
+In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing. We see what pitfalls your app can land into without loadbalancing, and then go on to setup a docker compose cluster locally to test our app with haproxy armoring it. And of course, memes included!">
 
 
 
-<meta itemprop="name" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1">
-<meta itemprop="description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
+
+	<meta itemprop="name" content="Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1">
+	<meta itemprop="description" content="Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.
 Thought of starting a blog to assimilate some ideas in a fun and interesting way. In this blogpost, I have talked about hands on loadbalancing with haproxy, coupled with go and docker compose.
-In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing.">
-<meta itemprop="datePublished" content="2023-02-23T11:24:56&#43;05:30" />
-<meta itemprop="dateModified" content="2023-02-23T11:24:56&#43;05:30" />
-<meta itemprop="wordCount" content="164">
-<meta itemprop="image" content="https://janasabuj.github.io/images/share.png"/>
-
-
-
-<meta itemprop="keywords" content="haproxy,golang,docker,elb,cloud,medium," />
+In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing. We see what pitfalls your app can land into without loadbalancing, and then go on to setup a docker compose cluster locally to test our app with haproxy armoring it. And of course, memes included!">
+	<meta itemprop="datePublished" content="2023-02-23T11:24:56+05:30">
+	<meta itemprop="dateModified" content="2023-02-23T11:24:56+05:30">
+	<meta itemprop="wordCount" content="164">
+	<meta itemprop="image" content="http://localhost:1313/images/share.png">
+	<meta itemprop="keywords" content="Haproxy,Golang,Docker,Elb,Cloud,Medium">
 <meta name="referrer" content="no-referrer-when-downgrade" />
 
   <style>
+  :root {
+    --width: 720px;
+    --font-main: Verdana, sans-serif;
+    --font-secondary: Verdana, sans-serif;
+    --font-scale: 1em;
+    --background-color: #fff;
+    --heading-color: #222;
+    --text-color: #444;
+    --link-color: #3273dc;
+    --visited-color: #8b6fcb;
+    --blockquote-color: #222;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background-color: #01242e;
+      --heading-color: #eee;
+      --text-color: #ddd;
+      --link-color: #8cc2dd;
+      --visited-color: #8b6fcb;
+      --blockquote-color: #ccc;
+    }
+  }
+
   body {
-    font-family: Verdana, sans-serif;
+    font-family: var(--font-secondary);
+    font-size: var(--font-scale);
     margin: auto;
     padding: 20px;
-    max-width: 720px;
+    max-width: var(--width);
     text-align: left;
-    background-color: #fff;
+    background-color: var(--background-color);
     word-wrap: break-word;
     overflow-wrap: break-word;
     line-height: 1.5;
-    color: #444;
+    color: var(--text-color);
   }
 
   h1,
@@ -69,40 +101,42 @@ In the modern world of distributed systems, it would be a sin to expose your app
   h3,
   h4,
   h5,
-  h6,
-  strong,
-  b {
-    color: #222;
+  h6 {
+    font-family: var(--font-main);
+    color: var(--heading-color);
   }
 
   a {
-    color: #3273dc;
-     
-  }
-
-  .title {
+    color: var(--link-color);
+    cursor: pointer;
     text-decoration: none;
-    border: 0;
   }
 
-  .title span {
-    font-weight: 400;
+  a:hover {
+    text-decoration: underline;
   }
 
   nav a {
-    margin-right: 10px;
+    margin-right: 8px;
   }
 
-  textarea {
-    width: 100%;
-    font-size: 16px;
+  strong,
+  b {
+    color: var(--heading-color);
   }
 
-  input {
-    font-size: 16px;
+  button {
+    margin: 0;
+    cursor: pointer;
   }
 
-  content {
+  time {
+    font-family: monospace;
+    font-style: normal;
+    font-size: 15px;
+  }
+
+  main {
     line-height: 1.6;
   }
 
@@ -110,54 +144,57 @@ In the modern world of distributed systems, it would be a sin to expose your app
     width: 100%;
   }
 
+  hr {
+    border: 0;
+    border-top: 1px dashed;
+  }
+
   img {
     max-width: 100%;
   }
 
   code {
-    padding: 2px 5px;
-    background-color: #f2f2f2;
-  }
-
-  pre code {
-    color: #222;
-    display: block;
-    padding: 20px;
-    white-space: pre-wrap;
-    font-size: 14px;
-    overflow-x: auto;
-  }
-
-  div.highlight pre {
-    background-color: initial;
-    color: initial;
-  }
-
-  div.highlight code {
-    background-color: unset;
-    color: unset;
+    font-family: monospace;
+    padding: 2px;
+    border-radius: 3px;
   }
 
   blockquote {
     border-left: 1px solid #999;
-    color: #222;
+    color: var(--blockquote-color);
     padding-left: 20px;
     font-style: italic;
   }
 
   footer {
-    padding: 25px;
+    padding: 25px 0;
     text-align: center;
   }
 
-  .helptext {
-    color: #777;
-    font-size: small;
+  .title:hover {
+    text-decoration: none;
   }
 
-  .errorlist {
-    color: #eba613;
-    font-size: small;
+  .title h1 {
+    font-size: 1.5em;
+  }
+
+  .inline {
+    width: auto !important;
+  }
+
+  .highlight,
+  .code {
+    border-radius: 3px;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    overflow-x: auto;
+  }
+
+  .highlight pre,
+  .code pre {
+    min-width: 100%;
+    width: max-content;
   }
 
    
@@ -175,55 +212,7 @@ In the modern world of distributed systems, it would be a sin to expose your app
   }
 
   ul.blog-posts li a:visited {
-    color: #d1d141;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    body {
-      background-color: #201e1e;
-      color: #f6eeee;
-    }
-
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6,
-    strong,
-    b {
-      color: #eee;
-    }
-
-    a {
-      color: #67f40f;
-    }
-
-    a:hover, a:visited, a:link, a:active {
-    text-decoration: none;
-    }
-
-    code {
-      background-color: #777777;
-    }
-
-    pre code {
-      color: #ddd;
-    }
-
-    blockquote {
-      color: #ccc;
-    }
-
-    textarea,
-    input {
-      background-color: #252525;
-      color: #ddd;
-    }
-
-    .helptext {
-      color: #aaa;
-    }
+    color: var(--visited-color);
   }
 
 </style>
@@ -234,8 +223,7 @@ In the modern world of distributed systems, it would be a sin to expose your app
   <header><a href="/" class="title">
   <h2>Sabuj Jana</h2>
 </a>
-<nav><a href="/">Home</a>
-
+<nav>
 <a href="/work/">Work</a>
 
 <a href="/posts">Blogs</a>
@@ -243,7 +231,6 @@ In the modern world of distributed systems, it would be a sin to expose your app
 <a href="/tags">Tags</a>
 
 <a href=""></a>
-
 
 </nav>
 </header>
@@ -259,19 +246,20 @@ In the modern world of distributed systems, it would be a sin to expose your app
 <p>The Github Code is enclosed <a href="https://github.com/JanaSabuj/medium-blogs/tree/main/haproxy-docker-1">here</a> for your exploration.</p>
 
 </content>
+
 <p>
   
-  <a href="https://janasabuj.github.io/tags/cloud/">#cloud</a>
+  <a href="http://localhost:1313/tags/haproxy/">#Haproxy</a>
   
-  <a href="https://janasabuj.github.io/tags/docker/">#docker</a>
+  <a href="http://localhost:1313/tags/golang/">#Golang</a>
   
-  <a href="https://janasabuj.github.io/tags/golang/">#golang</a>
+  <a href="http://localhost:1313/tags/docker/">#Docker</a>
   
-  <a href="https://janasabuj.github.io/tags/medium/">#medium</a>
+  <a href="http://localhost:1313/tags/elb/">#Elb</a>
   
-  <a href="https://janasabuj.github.io/tags/elb/">#elb</a>
+  <a href="http://localhost:1313/tags/cloud/">#Cloud</a>
   
-  <a href="https://janasabuj.github.io/tags/haproxy/">#haproxy</a>
+  <a href="http://localhost:1313/tags/medium/">#Medium</a>
   
 </p>
 
@@ -279,7 +267,7 @@ In the modern world of distributed systems, it would be a sin to expose your app
   <footer>
 </footer>
 
-    
+  
 </body>
 
 </html>
