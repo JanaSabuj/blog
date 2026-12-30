@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Sabuj Jana</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://janasabuj.github.io/tags/</link>
 		<description>Recent content in Tags on Sabuj Jana</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -14,264 +14,264 @@
 		
 			<lastBuildDate>Sun, 16 Jun 2024 19:39:33 +0530</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://janasabuj.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Ambient</title>
-				<link>http://localhost:1313/tags/ambient/</link>
+				<link>https://janasabuj.github.io/tags/ambient/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/ambient/</guid>
+				<guid>https://janasabuj.github.io/tags/ambient/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Cloud</title>
-				<link>http://localhost:1313/tags/cloud/</link>
+				<link>https://janasabuj.github.io/tags/cloud/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/cloud/</guid>
+				<guid>https://janasabuj.github.io/tags/cloud/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Docker</title>
-				<link>http://localhost:1313/tags/docker/</link>
+				<link>https://janasabuj.github.io/tags/docker/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/docker/</guid>
+				<guid>https://janasabuj.github.io/tags/docker/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Golang</title>
-				<link>http://localhost:1313/tags/golang/</link>
+				<link>https://janasabuj.github.io/tags/golang/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/golang/</guid>
+				<guid>https://janasabuj.github.io/tags/golang/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Istio</title>
-				<link>http://localhost:1313/tags/istio/</link>
+				<link>https://janasabuj.github.io/tags/istio/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/istio/</guid>
+				<guid>https://janasabuj.github.io/tags/istio/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Kubernetes</title>
-				<link>http://localhost:1313/tags/kubernetes/</link>
+				<link>https://janasabuj.github.io/tags/kubernetes/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/kubernetes/</guid>
+				<guid>https://janasabuj.github.io/tags/kubernetes/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Medium</title>
-				<link>http://localhost:1313/tags/medium/</link>
+				<link>https://janasabuj.github.io/tags/medium/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/medium/</guid>
+				<guid>https://janasabuj.github.io/tags/medium/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Waypoint</title>
-				<link>http://localhost:1313/tags/waypoint/</link>
+				<link>https://janasabuj.github.io/tags/waypoint/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/waypoint/</guid>
+				<guid>https://janasabuj.github.io/tags/waypoint/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Ztunnel</title>
-				<link>http://localhost:1313/tags/ztunnel/</link>
+				<link>https://janasabuj.github.io/tags/ztunnel/</link>
 				<pubDate>Sun, 16 Jun 2024 19:39:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/ztunnel/</guid>
+				<guid>https://janasabuj.github.io/tags/ztunnel/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Certification</title>
-				<link>http://localhost:1313/tags/certification/</link>
+				<link>https://janasabuj.github.io/tags/certification/</link>
 				<pubDate>Thu, 17 Aug 2023 17:38:21 +0530</pubDate>
-				<guid>http://localhost:1313/tags/certification/</guid>
+				<guid>https://janasabuj.github.io/tags/certification/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Gcp</title>
-				<link>http://localhost:1313/tags/gcp/</link>
+				<link>https://janasabuj.github.io/tags/gcp/</link>
 				<pubDate>Thu, 17 Aug 2023 17:38:21 +0530</pubDate>
-				<guid>http://localhost:1313/tags/gcp/</guid>
+				<guid>https://janasabuj.github.io/tags/gcp/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Fullstack</title>
-				<link>http://localhost:1313/tags/fullstack/</link>
+				<link>https://janasabuj.github.io/tags/fullstack/</link>
 				<pubDate>Wed, 09 Aug 2023 03:44:27 +0000</pubDate>
-				<guid>http://localhost:1313/tags/fullstack/</guid>
+				<guid>https://janasabuj.github.io/tags/fullstack/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Concurrency</title>
-				<link>http://localhost:1313/tags/concurrency/</link>
+				<link>https://janasabuj.github.io/tags/concurrency/</link>
 				<pubDate>Sat, 10 Jun 2023 09:55:54 +0530</pubDate>
-				<guid>http://localhost:1313/tags/concurrency/</guid>
+				<guid>https://janasabuj.github.io/tags/concurrency/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Download</title>
-				<link>http://localhost:1313/tags/download/</link>
+				<link>https://janasabuj.github.io/tags/download/</link>
 				<pubDate>Sat, 10 Jun 2023 09:55:54 +0530</pubDate>
-				<guid>http://localhost:1313/tags/download/</guid>
+				<guid>https://janasabuj.github.io/tags/download/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Http</title>
-				<link>http://localhost:1313/tags/http/</link>
+				<link>https://janasabuj.github.io/tags/http/</link>
 				<pubDate>Sat, 10 Jun 2023 09:55:54 +0530</pubDate>
-				<guid>http://localhost:1313/tags/http/</guid>
+				<guid>https://janasabuj.github.io/tags/http/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Cluster</title>
-				<link>http://localhost:1313/tags/cluster/</link>
+				<link>https://janasabuj.github.io/tags/cluster/</link>
 				<pubDate>Sat, 13 May 2023 00:37:14 +0530</pubDate>
-				<guid>http://localhost:1313/tags/cluster/</guid>
+				<guid>https://janasabuj.github.io/tags/cluster/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>K8soperator</title>
-				<link>http://localhost:1313/tags/k8soperator/</link>
+				<link>https://janasabuj.github.io/tags/k8soperator/</link>
 				<pubDate>Sat, 13 May 2023 00:37:14 +0530</pubDate>
-				<guid>http://localhost:1313/tags/k8soperator/</guid>
+				<guid>https://janasabuj.github.io/tags/k8soperator/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Pandoc</title>
-				<link>http://localhost:1313/tags/pandoc/</link>
+				<link>https://janasabuj.github.io/tags/pandoc/</link>
 				<pubDate>Sat, 13 May 2023 00:37:14 +0530</pubDate>
-				<guid>http://localhost:1313/tags/pandoc/</guid>
+				<guid>https://janasabuj.github.io/tags/pandoc/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Linux</title>
-				<link>http://localhost:1313/tags/linux/</link>
+				<link>https://janasabuj.github.io/tags/linux/</link>
 				<pubDate>Fri, 21 Apr 2023 21:48:32 +0530</pubDate>
-				<guid>http://localhost:1313/tags/linux/</guid>
+				<guid>https://janasabuj.github.io/tags/linux/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Nginx</title>
-				<link>http://localhost:1313/tags/nginx/</link>
+				<link>https://janasabuj.github.io/tags/nginx/</link>
 				<pubDate>Fri, 21 Apr 2023 21:48:32 +0530</pubDate>
-				<guid>http://localhost:1313/tags/nginx/</guid>
+				<guid>https://janasabuj.github.io/tags/nginx/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Ubuntu</title>
-				<link>http://localhost:1313/tags/ubuntu/</link>
+				<link>https://janasabuj.github.io/tags/ubuntu/</link>
 				<pubDate>Fri, 21 Apr 2023 21:48:32 +0530</pubDate>
-				<guid>http://localhost:1313/tags/ubuntu/</guid>
+				<guid>https://janasabuj.github.io/tags/ubuntu/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Api</title>
-				<link>http://localhost:1313/tags/api/</link>
+				<link>https://janasabuj.github.io/tags/api/</link>
 				<pubDate>Sat, 01 Apr 2023 11:42:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/api/</guid>
+				<guid>https://janasabuj.github.io/tags/api/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Gh-Pages</title>
-				<link>http://localhost:1313/tags/gh-pages/</link>
+				<link>https://janasabuj.github.io/tags/gh-pages/</link>
 				<pubDate>Sat, 01 Apr 2023 11:42:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/gh-pages/</guid>
+				<guid>https://janasabuj.github.io/tags/gh-pages/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Helm</title>
-				<link>http://localhost:1313/tags/helm/</link>
+				<link>https://janasabuj.github.io/tags/helm/</link>
 				<pubDate>Sat, 01 Apr 2023 11:42:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/helm/</guid>
+				<guid>https://janasabuj.github.io/tags/helm/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Mysql</title>
-				<link>http://localhost:1313/tags/mysql/</link>
+				<link>https://janasabuj.github.io/tags/mysql/</link>
 				<pubDate>Sat, 01 Apr 2023 11:42:33 +0530</pubDate>
-				<guid>http://localhost:1313/tags/mysql/</guid>
+				<guid>https://janasabuj.github.io/tags/mysql/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Elb</title>
-				<link>http://localhost:1313/tags/elb/</link>
+				<link>https://janasabuj.github.io/tags/elb/</link>
 				<pubDate>Thu, 23 Feb 2023 11:24:56 +0530</pubDate>
-				<guid>http://localhost:1313/tags/elb/</guid>
+				<guid>https://janasabuj.github.io/tags/elb/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Haproxy</title>
-				<link>http://localhost:1313/tags/haproxy/</link>
+				<link>https://janasabuj.github.io/tags/haproxy/</link>
 				<pubDate>Thu, 23 Feb 2023 11:24:56 +0530</pubDate>
-				<guid>http://localhost:1313/tags/haproxy/</guid>
+				<guid>https://janasabuj.github.io/tags/haproxy/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Amazon</title>
-				<link>http://localhost:1313/tags/amazon/</link>
+				<link>https://janasabuj.github.io/tags/amazon/</link>
 				<pubDate>Tue, 25 Jan 2022 11:22:20 +0530</pubDate>
-				<guid>http://localhost:1313/tags/amazon/</guid>
+				<guid>https://janasabuj.github.io/tags/amazon/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Company</title>
-				<link>http://localhost:1313/tags/company/</link>
+				<link>https://janasabuj.github.io/tags/company/</link>
 				<pubDate>Tue, 25 Jan 2022 11:22:20 +0530</pubDate>
-				<guid>http://localhost:1313/tags/company/</guid>
+				<guid>https://janasabuj.github.io/tags/company/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Internship</title>
-				<link>http://localhost:1313/tags/internship/</link>
+				<link>https://janasabuj.github.io/tags/internship/</link>
 				<pubDate>Tue, 25 Jan 2022 11:22:20 +0530</pubDate>
-				<guid>http://localhost:1313/tags/internship/</guid>
+				<guid>https://janasabuj.github.io/tags/internship/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Swag</title>
-				<link>http://localhost:1313/tags/swag/</link>
+				<link>https://janasabuj.github.io/tags/swag/</link>
 				<pubDate>Tue, 25 Jan 2022 11:22:20 +0530</pubDate>
-				<guid>http://localhost:1313/tags/swag/</guid>
+				<guid>https://janasabuj.github.io/tags/swag/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Codeforces</title>
-				<link>http://localhost:1313/tags/codeforces/</link>
+				<link>https://janasabuj.github.io/tags/codeforces/</link>
 				<pubDate>Fri, 07 Jan 2022 11:18:34 +0530</pubDate>
-				<guid>http://localhost:1313/tags/codeforces/</guid>
+				<guid>https://janasabuj.github.io/tags/codeforces/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Icpc</title>
-				<link>http://localhost:1313/tags/icpc/</link>
+				<link>https://janasabuj.github.io/tags/icpc/</link>
 				<pubDate>Fri, 07 Jan 2022 11:18:34 +0530</pubDate>
-				<guid>http://localhost:1313/tags/icpc/</guid>
+				<guid>https://janasabuj.github.io/tags/icpc/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Javascript</title>
-				<link>http://localhost:1313/tags/javascript/</link>
+				<link>https://janasabuj.github.io/tags/javascript/</link>
 				<pubDate>Sat, 18 Apr 2020 11:14:45 +0530</pubDate>
-				<guid>http://localhost:1313/tags/javascript/</guid>
+				<guid>https://janasabuj.github.io/tags/javascript/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>React</title>
-				<link>http://localhost:1313/tags/react/</link>
+				<link>https://janasabuj.github.io/tags/react/</link>
 				<pubDate>Sat, 18 Apr 2020 11:14:45 +0530</pubDate>
-				<guid>http://localhost:1313/tags/react/</guid>
+				<guid>https://janasabuj.github.io/tags/react/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Python</title>
-				<link>http://localhost:1313/tags/python/</link>
+				<link>https://janasabuj.github.io/tags/python/</link>
 				<pubDate>Sun, 29 Sep 2019 11:09:34 +0530</pubDate>
-				<guid>http://localhost:1313/tags/python/</guid>
+				<guid>https://janasabuj.github.io/tags/python/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Intro</title>
-				<link>http://localhost:1313/tags/intro/</link>
+				<link>https://janasabuj.github.io/tags/intro/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/intro/</guid>
+				<guid>https://janasabuj.github.io/tags/intro/</guid>
 				<description></description>
 			</item>
 	</channel>

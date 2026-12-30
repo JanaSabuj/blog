@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Company on Sabuj Jana</title>
-		<link>http://localhost:1313/tags/company/</link>
+		<link>https://janasabuj.github.io/tags/company/</link>
 		<description>Recent content in Company on Sabuj Jana</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Tue, 25 Jan 2022 11:22:20 +0530</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/company/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://janasabuj.github.io/tags/company/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Amazon 6 Month Internship</title>
-				<link>http://localhost:1313/posts/amz6m/</link>
+				<link>https://janasabuj.github.io/posts/amz6m/</link>
 				<pubDate>Tue, 25 Jan 2022 11:22:20 +0530</pubDate>
-				<guid>http://localhost:1313/posts/amz6m/</guid>
+				<guid>https://janasabuj.github.io/posts/amz6m/</guid>
 				<description>&lt;p&gt;I have received a 6-month SDE Internship offer from &lt;strong&gt;Amazon&lt;/strong&gt;, the FAANG tech goliath, starting from Jan 2022.&lt;/p&gt;&#xA;&lt;p&gt;It was a surreal experience and I blogged about it &lt;a href=&#34;https://medium.com/@SabujJanaCodes/amazon-6m-internship-cdd89f6a5431&#34;&gt;here&lt;/a&gt; on Medium.&lt;/p&gt;</description>
 			</item>
 	</channel>

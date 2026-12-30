@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Haproxy on Sabuj Jana</title>
-		<link>http://localhost:1313/tags/haproxy/</link>
+		<link>https://janasabuj.github.io/tags/haproxy/</link>
 		<description>Recent content in Haproxy on Sabuj Jana</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Thu, 23 Feb 2023 11:24:56 +0530</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/haproxy/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://janasabuj.github.io/tags/haproxy/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Hands on Haproxy LoadBalancing [with Go and Docker Compose]— Part 1</title>
-				<link>http://localhost:1313/posts/haproxy1/</link>
+				<link>https://janasabuj.github.io/posts/haproxy1/</link>
 				<pubDate>Thu, 23 Feb 2023 11:24:56 +0530</pubDate>
-				<guid>http://localhost:1313/posts/haproxy1/</guid>
+				<guid>https://janasabuj.github.io/posts/haproxy1/</guid>
 				<description>&lt;p&gt;Since I joined Flipkart, I have been been playing around with a lot of linux, networking, k8s, elb, go etc. Although hugely overwhelming at first sight, the learning is proving to be fun and interesting.&lt;/p&gt;&#xA;&lt;p&gt;Thought of starting a blog to assimilate some ideas in a fun and interesting way. In this blogpost, I have talked about hands on loadbalancing with haproxy, coupled with go and docker compose.&lt;/p&gt;&#xA;&lt;p&gt;In the modern world of distributed systems, it would be a sin to expose your applications without critical load balancing. We see what pitfalls your app can land into without loadbalancing, and then go on to setup a docker compose cluster locally to test our app with haproxy armoring it. And of course, memes included!&lt;/p&gt;</description>
 			</item>
 	</channel>
