@@ -26,7 +26,9 @@ Additionally, I am an ardent *Potterhead* since childhood.
 
 Ever since relocating to Bengaluru, I have taken up cooking, initially for survival and now it has turned fun. Would surely love a cooking companion.
 
-I am also exploring newer hobbies. Will update soon.
+Came back to Kolkata due to WFH and learnt driving. Driving locally now to accustom myself with the 4W.
+Will soon venture out into the wild!
+
 <!-- I am also interested in financial markets. Candlestick charts. -->
 
 There is more to me but [*Brevity is the soul of wit*]().
@@ -44,5 +46,4 @@ There is more to me but [*Brevity is the soul of wit*]().
 #### Subscribe
 You can subscribe to my [*Medium newsletter*](https://medium.com/@SabujJanaCodes/subscribe) here.
 
-Copyright @ *Sabuj Jana 2024*
-
+Copyright @ *Sabuj Jana' 2026*
