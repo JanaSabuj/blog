@@ -36,14 +36,15 @@ There is more to me but [*Brevity is the soul of wit*]().
 #### Get in Touch:
 * github: [@JanaSabuj](https://github.com/JanaSabuj)
 * linkedin: [@sabujisme](https://www.linkedin.com/in/sabujisme)
+* twitter: [@SabujJanaCodes](https://twitter.com/SabujJanaCodes) 
 * medium: [@SabujJanaCodes](https://medium.com/@SabujJanaCodes)
-<!-- * twitter: [@SabujJanaCodes](https://twitter.com/SabujJanaCodes) -->
+
 <!-- * instagram: [@sabuj_is_me](https://www.instagram.com/sabuj_is_me) -->
 
 #### Discuss a breakthrough idea ?
 * Email me : [jsabujofficial@gmail.com](mailto:jsabujofficial@gmail.com)
 
-#### Subscribe
-You can subscribe to my [*Medium newsletter*](https://medium.com/@SabujJanaCodes/subscribe) here.
+<!--#### Subscribe
+You can subscribe to my [*Medium newsletter*](https://medium.com/@SabujJanaCodes/subscribe) here.-->
 
 Copyright @ *Sabuj Jana' 2026*
