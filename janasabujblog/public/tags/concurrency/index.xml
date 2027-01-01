@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Concurrency on Sabuj Jana</title>
-		<link>https://janasabuj.github.io/tags/concurrency/</link>
+		<link>http://localhost:1313/tags/concurrency/</link>
 		<description>Recent content in Concurrency on Sabuj Jana</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -14,12 +14,12 @@
 		
 			<lastBuildDate>Sat, 10 Jun 2023 09:55:54 +0530</lastBuildDate>
 		
-			<atom:link href="https://janasabuj.github.io/tags/concurrency/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/tags/concurrency/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Leveraging Go concurrency: Building a public File Download Manager</title>
-				<link>https://janasabuj.github.io/posts/concurrent-file-downloader/</link>
+				<link>http://localhost:1313/posts/concurrent-file-downloader/</link>
 				<pubDate>Sat, 10 Jun 2023 09:55:54 +0530</pubDate>
-				<guid>https://janasabuj.github.io/posts/concurrent-file-downloader/</guid>
+				<guid>http://localhost:1313/posts/concurrent-file-downloader/</guid>
 				<description>&lt;p&gt;In this blog, we leverage the power of Golang&amp;rsquo;s concurrency constructs to write a concurrent file downloader.&lt;/p&gt;&#xA;&lt;p&gt;We discuss the pros and cons of downloading a file synchronously vs chunking the file up into smaller parts and downloading them asynchronously. Subsequently, we go ahead and write the entire appliacation in Go.&lt;/p&gt;&#xA;&lt;p&gt;We fire &amp;lsquo;chunk&amp;rsquo; no of goroutines in parallel to concurrently donwload each file chunk. Thereafter, we merge the temporary downloaded files and build the final downloaded file.&lt;/p&gt;</description>
 			</item>
 	</channel>
